@@ -1,0 +1,27 @@
+<svg width="800" height="360" viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Surgical Logbook">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#134e4a"/><stop offset="100%" stop-color="#0d9488"/>
+</linearGradient>
+<style>
+.title { font: 800 42px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+.desc { font: 500 23px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #e2e8f0; }
+.pill { font: 700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+.badge { font: 800 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; letter-spacing: 2px; }
+.mono { font: 800 40px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+</style>
+</defs>
+<rect width="800" height="360" rx="28" fill="url(#bg)"/>
+<circle cx="720" cy="-30" r="170" fill="#ffffff" opacity="0.10" style="animation: floaty 7s ease-in-out infinite"/>
+<circle cx="770" cy="300" r="110" fill="#ffffff" opacity="0.08" style="animation: floaty 6s ease-in-out infinite"/>
+<g fill="#ffffff" opacity="0.30">
+<circle cx="620" cy="150" r="2.6"/><circle cx="620" cy="180" r="2.6"/><circle cx="620" cy="210" r="2.6"/><circle cx="620" cy="240" r="2.6"/><circle cx="650" cy="150" r="2.6"/><circle cx="650" cy="180" r="2.6"/><circle cx="650" cy="210" r="2.6"/><circle cx="650" cy="240" r="2.6"/><circle cx="680" cy="150" r="2.6"/><circle cx="680" cy="180" r="2.6"/><circle cx="680" cy="210" r="2.6"/><circle cx="680" cy="240" r="2.6"/><circle cx="710" cy="150" r="2.6"/><circle cx="710" cy="180" r="2.6"/><circle cx="710" cy="210" r="2.6"/><circle cx="710" cy="240" r="2.6"/><circle cx="740" cy="150" r="2.6"/><circle cx="740" cy="180" r="2.6"/><circle cx="740" cy="210" r="2.6"/><circle cx="740" cy="240" r="2.6"/>
+</g>
+<rect x="44" y="40" width="84" height="84" rx="22" fill="#ffffff" opacity="0.20"/>
+<text class="mono" x="86" y="96" text-anchor="middle">SL</text>
+
+<text class="title" x="44" y="172">Surgical Logbook</text>
+<text class="desc" x="44" y="196">Case-logging web app for surgical</text><text class="desc" x="44" y="228">trainees to track cases and</text><text class="desc" x="44" y="260">training progress.</text>
+<rect x="44" y="282" width="131.0" height="36" rx="18" fill="#ffffff" opacity="0.18"/><text class="pill" x="109.5" y="306" text-anchor="middle">TypeScript</text><rect x="189.0" y="282" width="99.5" height="36" rx="18" fill="#ffffff" opacity="0.18"/><text class="pill" x="238.75" y="306" text-anchor="middle">Web App</text>
+</svg>
